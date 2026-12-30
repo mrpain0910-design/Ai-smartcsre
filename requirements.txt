@@ -1,6 +1,6 @@
 streamlit>=1.40
 pandas
-numpy
+numpy<2.6
 scikit-learn
 joblib
 pillow
