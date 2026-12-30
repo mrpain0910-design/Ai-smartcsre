@@ -1,0 +1,12 @@
+streamlit>=1.40
+pandas
+numpy
+scikit-learn
+joblib
+pillow
+pypdf
+plotly
+fpdf
+tzdata
+
+tensorflow-cpu
