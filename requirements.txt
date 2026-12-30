@@ -10,3 +10,5 @@ fpdf
 tzdata
 
 tensorflow-cpu
+
+tensorflow-cpu
