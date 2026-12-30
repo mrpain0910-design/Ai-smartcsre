@@ -286,7 +286,7 @@ is_ta = lang == "தமிழ்"
 
 # ---------- 1. DASHBOARD ----------
 if page == "Dashboard":
-    dashboard.dashboard(load_history(), is_ta, SKIN_INFO)
+    dashboard.dashboard(load_history(), is_ta, SKIN_KB)
 
 elif page == "Settings":
     st.session_state.city = st.text_input("Your Location (nearby doctors)", user_city)
